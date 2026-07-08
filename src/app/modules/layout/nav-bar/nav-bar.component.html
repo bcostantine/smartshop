@@ -1,18 +1,14 @@
-<div class="flex items-center gap-3 bg-mauve-50">
-  <!-- Logo -->
-  <img src="shop1.png" alt="Logo" class="h-15 w-10" />
-
-  <!-- System Name -->
-  <div>
-    <h1 class="text-lg font-bold text-white-800">Smart Shop</h1>
-  </div>
-</div>
-<!-- Sidebar -->
 <div class="w-64 min-h-screen bg-gray-300 text-black shadow-lg">
-  <!-- Logo -->
-  <!-- Menu -->
+  <div class="flex items-center gap-3 bg-gray-300">
+    <!-- Logo -->
+    <img src="smart.png" alt="Logo" class="h-15 w-10" />
+
+    <div>
+      <h1 class="text-lg font-bold text-white-800">Smart Shop</h1>
+    </div>
+  </div>
+  <div class="bg-white h-[0.8px]"></div>
   <ul class="mt-4 px-3 space-y-2">
-    <!-- Home -->
     <li>
       <a
         routerLink="home"
@@ -219,7 +215,7 @@
         <!-- Users -->
         <li>
           <a
-            routerLink="users"
+            routerLink="management/users"
             routerLinkActive="bg-emerald-600"
             class="flex items-center gap-3 px-4 py-2 hover:bg-slate-700 transition"
           >
@@ -245,7 +241,7 @@
         <!-- Roles -->
         <li>
           <a
-            routerLink="roles"
+            routerLink="management/roles"
             routerLinkActive="bg-emerald-600"
             class="flex items-center gap-3 px-4 py-2 hover:bg-slate-700 transition"
           >

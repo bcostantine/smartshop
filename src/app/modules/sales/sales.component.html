@@ -1,5 +1,4 @@
-<div class="min-h-screen bg-gray-100 p-6">
-  <!-- Header -->
+<div class="px-6">
   <div class="flex flex-col md:flex-row justify-between items-center mb-6">
     <div>
       <h1 class="text-3xl font-bold text-gray-800">Sales</h1>
@@ -13,7 +12,6 @@
     </button>
   </div>
 
-  <!-- Summary Cards -->
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
     <div class="bg-white rounded-xl shadow p-5">
       <h3 class="text-gray-500 text-sm">Today's Sales</h3>
@@ -36,7 +34,6 @@
     </div>
   </div>
 
-  <!-- Search -->
   <div class="mb-6 flex flex-col md:flex-row gap-4">
     <input
       type="text"
@@ -52,48 +49,43 @@
     </select>
   </div>
 
-  <!-- Sales Table -->
   <div class="bg-white rounded-xl shadow overflow-x-auto">
     <table class="min-w-full">
       <thead class="bg-slate-800 text-white">
         <tr>
-          <th class="px-5 py-4 text-left">Invoice No.</th>
-          <th class="px-5 py-4 text-left">Customer</th>
-          <th class="px-5 py-4 text-left">Product</th>
-          <th class="px-5 py-4 text-center">Quantity</th>
-          <th class="px-5 py-4 text-right">Unit Price</th>
-          <th class="px-5 py-4 text-right">Total</th>
-          <th class="px-5 py-4 text-left">Date</th>
-          <th class="px-5 py-4 text-center">Status</th>
-          <th class="px-5 py-4 text-center">Actions</th>
+          @for (column of tableColumns; track column) {
+            <th class="px-5 py-4 text-left">{{ column }}</th>
+          }
         </tr>
       </thead>
 
       <tbody class="divide-y divide-gray-200">
-        <tr class="hover:bg-gray-50">
-          <td class="px-5 py-4 font-semibold">INV-1001</td>
-          <td>John Smith</td>
-          <td>Dell Latitude 5440</td>
-          <td class="text-center">2</td>
-          <td class="text-right">$950</td>
-          <td class="text-right font-semibold">$1,900</td>
-          <td>07 Jul 2026</td>
-          <td class="text-center">
-            <span
-              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
-            >
-              Completed
-            </span>
-          </td>
-          <td class="text-center">
-            <button
-              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
-            >
-              View
-            </button>
-          </td>
-        </tr>
-
+        @for (data of tableData; track data.number) {
+          <tr class="hover:bg-gray-50">
+            <td class="px-5 py-4 font-semibold">{{ data.number }}</td>
+            <td>{{ data.customer }}</td>
+            <td>{{ data.product }}</td>
+            <td class="text-center">{{ data.quantity }}</td>
+            <td class="text-right">${{ data.unit_price }}</td>
+            <td class="text-right font-semibold">${{ data.total }}</td>
+            <td>{{ data.date }}</td>
+            <td class="text-center">
+              <span
+                class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+              >
+                {{ data.status }}
+              </span>
+            </td>
+            <td class="text-center">
+              <button
+                class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+              >
+                View
+              </button>
+            </td>
+          </tr>
+        }
+        <!-- 
         <tr class="hover:bg-gray-50">
           <td class="px-5 py-4 font-semibold">INV-1002</td>
           <td>Sarah Johnson</td>
@@ -236,7 +228,7 @@
               View
             </button>
           </td>
-        </tr>
+        </tr> -->
       </tbody>
     </table>
   </div>
