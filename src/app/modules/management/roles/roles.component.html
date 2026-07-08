@@ -1,0 +1,168 @@
+<div class="min-h-screen bg-slate-100 p-6">
+  <!-- Header -->
+  <div class="flex justify-between items-center mb-8">
+    <div>
+      <h1 class="text-3xl font-bold text-slate-800">Roles & Permissions</h1>
+
+      <p class="text-gray-500">Assign permissions to each system role.</p>
+    </div>
+
+    <button
+      class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-3 rounded-lg shadow"
+    >
+      + Create Role
+    </button>
+  </div>
+
+  <!-- Role Selection -->
+
+  <div class="bg-white rounded-xl shadow p-6 mb-6">
+    <label class="block font-semibold mb-2"> Select Role </label>
+
+    <select
+      class="w-full border rounded-lg px-4 py-3 focus:ring-2 focus:ring-emerald-500"
+    >
+      <option>Administrator</option>
+      <option>Manager</option>
+      <option>Cashier</option>
+      <option>Store Keeper</option>
+      <option>Sales Officer</option>
+    </select>
+  </div>
+
+  <!-- Permissions -->
+
+  <div class="bg-white rounded-xl shadow overflow-hidden">
+    <div class="p-6 border-b">
+      <h2 class="text-xl font-semibold">Module Permissions</h2>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="w-full">
+        <thead class="bg-gray-50">
+          <tr>
+            <th class="text-left px-6 py-4">Module</th>
+
+            <th class="text-center">View</th>
+
+            <th class="text-center">Create</th>
+
+            <th class="text-center">Update</th>
+
+            <th class="text-center">Delete</th>
+
+            <th class="text-center">Export</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Dashboard</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center">-</td>
+            <td class="text-center">-</td>
+            <td class="text-center">-</td>
+            <td class="text-center">-</td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Products</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Inventory</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Sales</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Customers</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Staff</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Users</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Roles</td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Reports</td>
+            <td class="text-center"><input type="checkbox" checked /></td>
+            <td class="text-center">-</td>
+            <td class="text-center">-</td>
+            <td class="text-center">-</td>
+            <td class="text-center"><input type="checkbox" /></td>
+          </tr>
+
+          <tr class="border-t hover:bg-gray-50">
+            <td class="px-6 py-4 font-medium">Settings</td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center"><input type="checkbox" /></td>
+            <td class="text-center">-</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Footer -->
+
+    <div class="flex justify-end gap-4 p-6 border-t">
+      <button
+        class="px-5 py-3 rounded-lg border border-gray-300 hover:bg-gray-100"
+      >
+        Cancel
+      </button>
+
+      <button
+        class="px-5 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white"
+      >
+        Save Permissions
+      </button>
+    </div>
+  </div>
+</div>

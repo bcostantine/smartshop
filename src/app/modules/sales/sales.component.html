@@ -1,0 +1,243 @@
+<div class="min-h-screen bg-gray-100 p-6">
+  <!-- Header -->
+  <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+    <div>
+      <h1 class="text-3xl font-bold text-gray-800">Sales</h1>
+      <p class="text-gray-500">Manage customer sales and transactions</p>
+    </div>
+
+    <button
+      class="mt-4 md:mt-0 bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-lg shadow"
+    >
+      + New Sale
+    </button>
+  </div>
+
+  <!-- Summary Cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Today's Sales</h3>
+      <p class="text-3xl font-bold text-green-600">$4,850</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Orders</h3>
+      <p class="text-3xl font-bold text-blue-600">38</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Products Sold</h3>
+      <p class="text-3xl font-bold text-purple-600">112</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Pending Payments</h3>
+      <p class="text-3xl font-bold text-red-600">5</p>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="mb-6 flex flex-col md:flex-row gap-4">
+    <input
+      type="text"
+      placeholder="Search sales..."
+      class="flex-1 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500"
+    />
+
+    <select class="px-4 py-3 border rounded-lg">
+      <option>All Status</option>
+      <option>Completed</option>
+      <option>Pending</option>
+      <option>Cancelled</option>
+    </select>
+  </div>
+
+  <!-- Sales Table -->
+  <div class="bg-white rounded-xl shadow overflow-x-auto">
+    <table class="min-w-full">
+      <thead class="bg-slate-800 text-white">
+        <tr>
+          <th class="px-5 py-4 text-left">Invoice No.</th>
+          <th class="px-5 py-4 text-left">Customer</th>
+          <th class="px-5 py-4 text-left">Product</th>
+          <th class="px-5 py-4 text-center">Quantity</th>
+          <th class="px-5 py-4 text-right">Unit Price</th>
+          <th class="px-5 py-4 text-right">Total</th>
+          <th class="px-5 py-4 text-left">Date</th>
+          <th class="px-5 py-4 text-center">Status</th>
+          <th class="px-5 py-4 text-center">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody class="divide-y divide-gray-200">
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">INV-1001</td>
+          <td>John Smith</td>
+          <td>Dell Latitude 5440</td>
+          <td class="text-center">2</td>
+          <td class="text-right">$950</td>
+          <td class="text-right font-semibold">$1,900</td>
+          <td>07 Jul 2026</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Completed
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              View
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">INV-1002</td>
+          <td>Sarah Johnson</td>
+          <td>HP EliteBook 840</td>
+          <td class="text-center">1</td>
+          <td class="text-right">$890</td>
+          <td class="text-right font-semibold">$890</td>
+          <td>07 Jul 2026</td>
+          <td class="text-center">
+            <span
+              class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm"
+            >
+              Pending
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              View
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">INV-1003</td>
+          <td>ABC Company</td>
+          <td>Lenovo ThinkCentre M70</td>
+          <td class="text-center">5</td>
+          <td class="text-right">$720</td>
+          <td class="text-right font-semibold">$3,600</td>
+          <td>06 Jul 2026</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Completed
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              View
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">INV-1004</td>
+          <td>Government Office</td>
+          <td>Dell 24" Monitor</td>
+          <td class="text-center">10</td>
+          <td class="text-right">$210</td>
+          <td class="text-right font-semibold">$2,100</td>
+          <td>06 Jul 2026</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Completed
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              View
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">INV-1005</td>
+          <td>Michael Brown</td>
+          <td>Canon Laser Printer</td>
+          <td class="text-center">1</td>
+          <td class="text-right">$350</td>
+          <td class="text-right font-semibold">$350</td>
+          <td>05 Jul 2026</td>
+          <td class="text-center">
+            <span
+              class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm"
+            >
+              Cancelled
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              View
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">INV-1006</td>
+          <td>Tech Solutions Ltd</td>
+          <td>Dell PowerEdge R750</td>
+          <td class="text-center">1</td>
+          <td class="text-right">$4,500</td>
+          <td class="text-right font-semibold">$4,500</td>
+          <td>05 Jul 2026</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Completed
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              View
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">INV-1007</td>
+          <td>City College</td>
+          <td>HPE ProLiant DL380</td>
+          <td class="text-center">2</td>
+          <td class="text-right">$3,200</td>
+          <td class="text-right font-semibold">$6,400</td>
+          <td>04 Jul 2026</td>
+          <td class="text-center">
+            <span
+              class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm"
+            >
+              Pending
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              View
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

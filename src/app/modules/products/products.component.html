@@ -1,0 +1,252 @@
+<div class="p-6 bg-gray-100 min-h-screen">
+  <!-- Header -->
+  <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+    <div>
+      <h1 class="text-3xl font-bold text-gray-800">Products</h1>
+      <p class="text-gray-500">Manage your products</p>
+    </div>
+
+    <button
+      class="mt-4 md:mt-0 bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-lg shadow"
+    >
+      + Add Product
+    </button>
+  </div>
+
+  <!-- Search -->
+  <div class="mb-6">
+    <input
+      type="text"
+      placeholder="Search products..."
+      class="w-full md:w-96 px-4 py-3 border rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none"
+    />
+  </div>
+
+  <!-- Product Table -->
+  <div class="bg-white rounded-xl shadow overflow-x-auto">
+    <table class="min-w-full text-sm">
+      <thead class="bg-slate-800 text-white">
+        <tr>
+          <th class="px-6 py-4 text-left">#</th>
+          <th class="px-6 py-4 text-left">Product Name</th>
+          <th class="px-6 py-4 text-left">Category</th>
+          <th class="px-6 py-4 text-left">Brand</th>
+          <th class="px-6 py-4 text-left">Price</th>
+          <th class="px-6 py-4 text-left">Stock</th>
+          <th class="px-6 py-4 text-left">Status</th>
+          <th class="px-6 py-4 text-center">Action</th>
+        </tr>
+      </thead>
+
+      <tbody class="divide-y divide-gray-200">
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">1</td>
+          <td class="px-6 py-4 font-semibold">Dell Latitude 5440 Laptop</td>
+          <td class="px-6 py-4">Laptop</td>
+          <td class="px-6 py-4">Dell</td>
+          <td class="px-6 py-4">$950</td>
+          <td class="px-6 py-4">20</td>
+          <td>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full"
+              >Available</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">2</td>
+          <td class="px-6 py-4 font-semibold">HP EliteBook 840 G10</td>
+          <td class="px-6 py-4">Laptop</td>
+          <td class="px-6 py-4">HP</td>
+          <td class="px-6 py-4">$1,100</td>
+          <td class="px-6 py-4">12</td>
+          <td>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full"
+              >Available</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">3</td>
+          <td class="px-6 py-4 font-semibold">Dell 24" LED Monitor</td>
+          <td class="px-6 py-4">Monitor</td>
+          <td class="px-6 py-4">Dell</td>
+          <td class="px-6 py-4">$180</td>
+          <td class="px-6 py-4">45</td>
+          <td>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full"
+              >Available</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">4</td>
+          <td class="px-6 py-4 font-semibold">Samsung 27" Monitor</td>
+          <td class="px-6 py-4">Monitor</td>
+          <td class="px-6 py-4">Samsung</td>
+          <td class="px-6 py-4">$260</td>
+          <td class="px-6 py-4">18</td>
+          <td>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full"
+              >Available</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">5</td>
+          <td class="px-6 py-4 font-semibold">HP ProDesk 400 Desktop</td>
+          <td class="px-6 py-4">Desktop</td>
+          <td class="px-6 py-4">HP</td>
+          <td class="px-6 py-4">$750</td>
+          <td class="px-6 py-4">8</td>
+          <td>
+            <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full"
+              >Low Stock</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">6</td>
+          <td class="px-6 py-4 font-semibold">Lenovo ThinkCentre M70</td>
+          <td class="px-6 py-4">Desktop</td>
+          <td class="px-6 py-4">Lenovo</td>
+          <td class="px-6 py-4">$810</td>
+          <td class="px-6 py-4">10</td>
+          <td>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full"
+              >Available</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">7</td>
+          <td class="px-6 py-4 font-semibold">Dell PowerEdge R750</td>
+          <td class="px-6 py-4">Server</td>
+          <td class="px-6 py-4">Dell</td>
+          <td class="px-6 py-4">$5,500</td>
+          <td class="px-6 py-4">4</td>
+          <td>
+            <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full"
+              >Low Stock</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-6 py-4">8</td>
+          <td class="px-6 py-4 font-semibold">HPE ProLiant DL380 Gen11</td>
+          <td class="px-6 py-4">Server</td>
+          <td class="px-6 py-4">HPE</td>
+          <td class="px-6 py-4">$6,300</td>
+          <td class="px-6 py-4">2</td>
+          <td>
+            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full"
+              >Limited</span
+            >
+          </td>
+          <td class="px-6 py-4 text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+            <button
+              class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700 ml-2"
+            >
+              Delete
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,90 @@
+<header class="w-full bg-white border-b border-gray-200 shadow-sm px-4 py-2">
+  <div class="flex items-center justify-between">
+    <!-- Left Section -->
+    <div class="flex items-center gap-3 flex-1">
+      <!-- Menu Button -->
+      <button class="p-2 rounded-md hover:bg-gray-100 transition">
+        <!-- Hamburger Icon -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-gray-700"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"
+          />
+        </svg>
+      </button>
+
+      <!-- Search Box -->
+      <div class="relative flex-1 max-w-2xl">
+        <!-- Search Icon -->
+        <div
+          class="absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-5 h-5 text-gray-500"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14z"
+            />
+          </svg>
+        </div>
+
+        <input
+          type="text"
+          placeholder="Search anything here..."
+          class="w-full h-11 rounded-md border border-gray-300 bg-gray-50 pl-12 pr-4 text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+        />
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="ml-6 flex items-center">
+      <button
+        class="flex items-center gap-2 rounded-md px-3 py-2 hover:bg-gray-100 transition"
+      >
+        <!-- Globe Icon -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-gray-700"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M21 12A9 9 0 113 12a9 9 0 0118 0z"
+          />
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 010 18M12 3a15 15 0 000 18"
+          />
+        </svg>
+
+        <select
+          class="bg-transparent text-gray-700 outline-none cursor-pointer"
+        >
+          <option value="en">English</option>
+          <option value="sw">Swahili</option>
+        </select>
+      </button>
+    </div>
+  </div>
+</header>

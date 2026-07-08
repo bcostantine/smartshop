@@ -1,0 +1,233 @@
+<div class="min-h-screen bg-slate-100 p-6">
+  <!-- Header -->
+  <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+    <div>
+      <h1 class="text-3xl font-bold text-slate-800">Smart Shop Dashboard</h1>
+      <p class="text-gray-500">
+        Welcome back! Here's today's business overview.
+      </p>
+    </div>
+
+    <button
+      class="mt-4 md:mt-0 bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-lg shadow"
+    >
+      + New Sale
+    </button>
+  </div>
+
+  <!-- Statistics Cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-6 mb-8">
+    <!-- Products -->
+    <div class="bg-white rounded-xl shadow p-5">
+      <div class="flex justify-between items-center">
+        <div>
+          <p class="text-gray-500">Products</p>
+          <h2 class="text-3xl font-bold mt-2">254</h2>
+          <p class="text-green-600 mt-2 text-sm">+12 New Products</p>
+        </div>
+
+        <div class="bg-blue-100 p-4 rounded-full">📦</div>
+      </div>
+    </div>
+
+    <!-- Inventory -->
+    <div class="bg-white rounded-xl shadow p-5">
+      <div class="flex justify-between items-center">
+        <div>
+          <p class="text-gray-500">Inventory</p>
+          <h2 class="text-3xl font-bold mt-2">5,620</h2>
+          <p class="text-yellow-600 mt-2 text-sm">18 Low Stock</p>
+        </div>
+
+        <div class="bg-yellow-100 p-4 rounded-full">🏬</div>
+      </div>
+    </div>
+
+    <!-- Sales -->
+    <div class="bg-white rounded-xl shadow p-5">
+      <div class="flex justify-between items-center">
+        <div>
+          <p class="text-gray-500">Sales</p>
+          <h2 class="text-3xl font-bold mt-2">$24,560</h2>
+          <p class="text-green-600 mt-2 text-sm">+15% This Month</p>
+        </div>
+
+        <div class="bg-green-100 p-4 rounded-full">💰</div>
+      </div>
+    </div>
+
+    <!-- Staff -->
+    <div class="bg-white rounded-xl shadow p-5">
+      <div class="flex justify-between items-center">
+        <div>
+          <p class="text-gray-500">Staff</p>
+          <h2 class="text-3xl font-bold mt-2">24</h2>
+          <p class="text-blue-600 mt-2 text-sm">22 Active</p>
+        </div>
+
+        <div class="bg-indigo-100 p-4 rounded-full">👨‍💼</div>
+      </div>
+    </div>
+
+    <!-- Customers -->
+    <div class="bg-white rounded-xl shadow p-5">
+      <div class="flex justify-between items-center">
+        <div>
+          <p class="text-gray-500">Customers</p>
+          <h2 class="text-3xl font-bold mt-2">1,245</h2>
+          <p class="text-green-600 mt-2 text-sm">+38 New</p>
+        </div>
+
+        <div class="bg-pink-100 p-4 rounded-full">👥</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Charts Area -->
+  <div class="grid lg:grid-cols-3 gap-6 mb-8">
+    <!-- Sales Chart -->
+    <div class="lg:col-span-2 bg-white rounded-xl shadow p-6">
+      <div class="flex justify-between mb-6">
+        <h2 class="font-semibold text-lg">Monthly Sales</h2>
+
+        <select class="border rounded-lg px-3 py-2">
+          <option>2026</option>
+          <option>2025</option>
+        </select>
+      </div>
+
+      <div
+        class="h-80 border-2 border-dashed border-gray-300 rounded-lg flex justify-center items-center text-gray-400"
+      >
+        Plotly / Chart.js goes here
+      </div>
+    </div>
+
+    <!-- Quick Summary -->
+    <div class="bg-white rounded-xl shadow p-6">
+      <h2 class="font-semibold text-lg mb-6">Business Summary</h2>
+
+      <div class="space-y-5">
+        <div class="flex justify-between">
+          <span>Total Revenue</span>
+          <span class="font-bold text-green-600"> $125,600 </span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Total Orders</span>
+          <span class="font-bold"> 1,548 </span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Pending Orders</span>
+          <span class="font-bold text-orange-600"> 26 </span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Completed Orders</span>
+          <span class="font-bold text-green-600"> 1,522 </span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Profit</span>
+          <span class="font-bold text-blue-600"> $52,400 </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Grid -->
+  <div class="grid lg:grid-cols-3 gap-6">
+    <!-- Recent Sales -->
+    <div class="lg:col-span-2 bg-white rounded-xl shadow p-6">
+      <h2 class="font-semibold text-lg mb-4">Recent Sales</h2>
+
+      <div class="overflow-x-auto">
+        <table class="w-full">
+          <thead>
+            <tr class="border-b">
+              <th class="text-left py-3">Customer</th>
+              <th class="text-left">Product</th>
+              <th class="text-left">Amount</th>
+              <th class="text-left">Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr class="border-b hover:bg-gray-50">
+              <td class="py-3">John Smith</td>
+              <td>HP Laptop</td>
+              <td>$980</td>
+              <td>
+                <span
+                  class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+                >
+                  Paid
+                </span>
+              </td>
+            </tr>
+
+            <tr class="border-b hover:bg-gray-50">
+              <td class="py-3">Maria</td>
+              <td>Monitor</td>
+              <td>$350</td>
+              <td>
+                <span
+                  class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm"
+                >
+                  Pending
+                </span>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-gray-50">
+              <td class="py-3">David</td>
+              <td>Desktop PC</td>
+              <td>$1,200</td>
+              <td>
+                <span
+                  class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+                >
+                  Paid
+                </span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Low Stock -->
+    <div class="bg-white rounded-xl shadow p-6">
+      <h2 class="font-semibold text-lg mb-5">Low Stock Products</h2>
+
+      <div class="space-y-5">
+        <div class="flex justify-between">
+          <span>HP Laptop</span>
+          <span class="text-red-600 font-bold">4 Left</span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Dell Monitor</span>
+          <span class="text-red-600 font-bold">2 Left</span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Keyboard</span>
+          <span class="text-orange-500 font-bold">6 Left</span>
+        </div>
+
+        <div class="flex justify-between">
+          <span>Printer</span>
+          <span class="text-red-600 font-bold">1 Left</span>
+        </div>
+      </div>
+
+      <button
+        class="mt-8 w-full bg-red-500 hover:bg-red-600 text-white py-3 rounded-lg"
+      >
+        Restock Products
+      </button>
+    </div>
+  </div>
+</div>

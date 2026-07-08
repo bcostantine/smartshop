@@ -1,0 +1,261 @@
+<div class="min-h-screen bg-gray-100 p-6">
+  <!-- Header -->
+  <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+    <div>
+      <h1 class="text-3xl font-bold text-gray-800">Staff Management</h1>
+      <p class="text-gray-500">Manage employees and their information</p>
+    </div>
+
+    <button
+      class="mt-4 md:mt-0 bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-lg shadow"
+    >
+      + Add Staff
+    </button>
+  </div>
+
+  <!-- Summary Cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Total Staff</h3>
+      <p class="text-3xl font-bold text-blue-600">32</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Active Staff</h3>
+      <p class="text-3xl font-bold text-green-600">29</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">On Leave</h3>
+      <p class="text-3xl font-bold text-yellow-500">2</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Inactive</h3>
+      <p class="text-3xl font-bold text-red-600">1</p>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="mb-6 flex flex-col md:flex-row gap-4">
+    <input
+      type="text"
+      placeholder="Search staff..."
+      class="flex-1 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500"
+    />
+
+    <select class="px-4 py-3 border rounded-lg">
+      <option>All Departments</option>
+      <option>Management</option>
+      <option>Sales</option>
+      <option>Inventory</option>
+      <option>Finance</option>
+      <option>IT Support</option>
+      <option>Customer Service</option>
+    </select>
+  </div>
+
+  <!-- Staff Table -->
+  <div class="bg-white rounded-xl shadow overflow-x-auto">
+    <table class="min-w-full">
+      <thead class="bg-slate-800 text-white">
+        <tr>
+          <th class="px-5 py-4 text-left">Employee ID</th>
+          <th class="px-5 py-4 text-left">Full Name</th>
+          <th class="px-5 py-4 text-left">Position</th>
+          <th class="px-5 py-4 text-left">Department</th>
+          <th class="px-5 py-4 text-left">Phone</th>
+          <th class="px-5 py-4 text-left">Email</th>
+          <th class="px-5 py-4 text-center">Status</th>
+          <th class="px-5 py-4 text-center">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody class="divide-y divide-gray-200">
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP001</td>
+          <td>John Smith</td>
+          <td>Store Manager</td>
+          <td>Management</td>
+          <td>+255 712 345 678</td>
+          <td>john&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Active
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP002</td>
+          <td>Sarah Johnson</td>
+          <td>Sales Officer</td>
+          <td>Sales</td>
+          <td>+255 713 456 789</td>
+          <td>sarah&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Active
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP003</td>
+          <td>Michael Brown</td>
+          <td>Inventory Officer</td>
+          <td>Inventory</td>
+          <td>+255 714 567 890</td>
+          <td>michael&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm"
+            >
+              On Leave
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP004</td>
+          <td>Emily Davis</td>
+          <td>Cashier</td>
+          <td>Sales</td>
+          <td>+255 715 678 901</td>
+          <td>emily&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Active
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP005</td>
+          <td>David Wilson</td>
+          <td>IT Support</td>
+          <td>IT Support</td>
+          <td>+255 716 789 012</td>
+          <td>david&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Active
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP006</td>
+          <td>Grace Thomas</td>
+          <td>Accountant</td>
+          <td>Finance</td>
+          <td>+255 717 890 123</td>
+          <td>grace&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm"
+            >
+              Inactive
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP007</td>
+          <td>James Anderson</td>
+          <td>Customer Support</td>
+          <td>Customer Service</td>
+          <td>+255 718 901 234</td>
+          <td>james&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Active
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">EMP008</td>
+          <td>Linda Jackson</td>
+          <td>Sales Executive</td>
+          <td>Sales</td>
+          <td>+255 719 012 345</td>
+          <td>linda&#64;smartshop.com</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Active
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

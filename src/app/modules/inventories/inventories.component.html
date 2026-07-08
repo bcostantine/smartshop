@@ -1,0 +1,238 @@
+<div class="min-h-screen bg-gray-100 p-6">
+  <!-- Header -->
+  <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+    <div>
+      <h1 class="text-3xl font-bold text-gray-800">Inventories</h1>
+      <p class="text-gray-500">Monitor and manage stock levels</p>
+    </div>
+
+    <button
+      class="mt-4 md:mt-0 bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-lg shadow"
+    >
+      + Add Inventory
+    </button>
+  </div>
+
+  <!-- Summary Cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Total Products</h3>
+      <p class="text-3xl font-bold text-blue-600">245</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Items In Stock</h3>
+      <p class="text-3xl font-bold text-green-600">1,850</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Low Stock</h3>
+      <p class="text-3xl font-bold text-yellow-500">12</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow p-5">
+      <h3 class="text-gray-500 text-sm">Out of Stock</h3>
+      <p class="text-3xl font-bold text-red-600">5</p>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="mb-6 flex flex-col md:flex-row gap-4">
+    <input
+      type="text"
+      placeholder="Search inventory..."
+      class="flex-1 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500"
+    />
+
+    <select class="px-4 py-3 border rounded-lg">
+      <option>All Categories</option>
+      <option>Laptops</option>
+      <option>Desktops</option>
+      <option>Monitors</option>
+      <option>Servers</option>
+      <option>Printers</option>
+      <option>Accessories</option>
+    </select>
+  </div>
+
+  <!-- Inventory Table -->
+  <div class="bg-white rounded-xl shadow overflow-x-auto">
+    <table class="min-w-full">
+      <thead class="bg-slate-800 text-white">
+        <tr>
+          <th class="px-5 py-4 text-left">Product</th>
+          <th class="px-5 py-4 text-left">Category</th>
+          <th class="px-5 py-4 text-center">Quantity</th>
+          <th class="px-5 py-4 text-center">Reorder Level</th>
+          <th class="px-5 py-4 text-left">Warehouse</th>
+          <th class="px-5 py-4 text-left">Supplier</th>
+          <th class="px-5 py-4 text-center">Status</th>
+          <th class="px-5 py-4 text-center">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody class="divide-y divide-gray-200">
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">Dell Latitude 5440</td>
+          <td>Laptop</td>
+          <td class="text-center">45</td>
+          <td class="text-center">10</td>
+          <td>Main Store</td>
+          <td>Dell Tanzania</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              In Stock
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">HP EliteBook 840</td>
+          <td>Laptop</td>
+          <td class="text-center">8</td>
+          <td class="text-center">10</td>
+          <td>Main Store</td>
+          <td>HP Africa</td>
+          <td class="text-center">
+            <span
+              class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm"
+            >
+              Low Stock
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">Dell 24" Monitor</td>
+          <td>Monitor</td>
+          <td class="text-center">65</td>
+          <td class="text-center">15</td>
+          <td>Warehouse A</td>
+          <td>Dell Tanzania</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              In Stock
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">Lenovo ThinkCentre M70</td>
+          <td>Desktop</td>
+          <td class="text-center">20</td>
+          <td class="text-center">8</td>
+          <td>Warehouse B</td>
+          <td>Lenovo East Africa</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Available
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">Dell PowerEdge R750</td>
+          <td>Server</td>
+          <td class="text-center">3</td>
+          <td class="text-center">5</td>
+          <td>Server Room</td>
+          <td>Dell Technologies</td>
+          <td class="text-center">
+            <span
+              class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm"
+            >
+              Critical
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">HPE ProLiant DL380</td>
+          <td>Server</td>
+          <td class="text-center">6</td>
+          <td class="text-center">4</td>
+          <td>Server Room</td>
+          <td>HPE Tanzania</td>
+          <td class="text-center">
+            <span
+              class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+            >
+              Available
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-gray-50">
+          <td class="px-5 py-4 font-semibold">Canon Laser Printer</td>
+          <td>Printer</td>
+          <td class="text-center">0</td>
+          <td class="text-center">5</td>
+          <td>Warehouse A</td>
+          <td>Canon Ltd</td>
+          <td class="text-center">
+            <span
+              class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm"
+            >
+              Out of Stock
+            </span>
+          </td>
+          <td class="text-center">
+            <button
+              class="bg-blue-600 text-white px-3 py-1 rounded hover:bg-blue-700"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
