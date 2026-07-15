@@ -1,12 +1,22 @@
 import { Component } from '@angular/core';
+import { SaleFormComponent } from './sale-form/sale-form.component';
+import { NgClass } from '@angular/common';
 
 @Component({
   selector: 'app-sales',
-  imports: [],
+  imports: [SaleFormComponent, NgClass],
   templateUrl: './sales.component.html',
   styleUrl: './sales.component.css',
 })
 export class SalesComponent {
+  totalSales = '4,850';
+  orders = 38;
+  products = 112;
+  pendingPayment = 5;
+
+  viewMode = 'table';
+  buttonLabel = '+ New Sale';
+
   tableColumns: string[] = [
     'Invoice No.',
     'Customer',
@@ -41,4 +51,14 @@ export class SalesComponent {
       status: 'Completed',
     },
   ];
+
+  changeView() {
+    if (this.viewMode == 'table') {
+      this.viewMode = 'form';
+      this.buttonLabel = 'close';
+    } else {
+      this.viewMode = 'table';
+      this.buttonLabel = '+ New Sale';
+    }
+  }
 }

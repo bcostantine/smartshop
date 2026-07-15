@@ -6,86 +6,94 @@
     </div>
 
     <button
-      class="mt-4 md:mt-0 bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-lg shadow"
+      [disabled]="false"
+      [ngClass]="{
+        'bg-emerald-600 hover:bg-emerald-700 text-white': viewMode == 'table',
+        'bg-red-600 hover:bg-red-700 text-white': viewMode == 'form',
+      }"
+      (click)="changeView()"
+      class="mt-4 disabled:bg-gray-300 md:mt-0 px-5 py-2 rounded-lg shadow"
     >
-      + New Sale
+      {{ buttonLabel }}
     </button>
   </div>
 
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
-    <div class="bg-white rounded-xl shadow p-5">
-      <h3 class="text-gray-500 text-sm">Today's Sales</h3>
-      <p class="text-3xl font-bold text-green-600">$4,850</p>
-    </div>
+  @if (viewMode == "table") {
+    <div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+        <div class="bg-white rounded-xl shadow p-5">
+          <h3 class="text-gray-500 text-sm">Today's Sales</h3>
+          <p class="text-3xl font-bold text-green-600">${{ totalSales }}</p>
+        </div>
 
-    <div class="bg-white rounded-xl shadow p-5">
-      <h3 class="text-gray-500 text-sm">Orders</h3>
-      <p class="text-3xl font-bold text-blue-600">38</p>
-    </div>
+        <div class="bg-white rounded-xl shadow p-5">
+          <h3 class="text-gray-500 text-sm">Orders</h3>
+          <p class="text-3xl font-bold text-blue-600">{{ orders }}</p>
+        </div>
 
-    <div class="bg-white rounded-xl shadow p-5">
-      <h3 class="text-gray-500 text-sm">Products Sold</h3>
-      <p class="text-3xl font-bold text-purple-600">112</p>
-    </div>
+        <div class="bg-white rounded-xl shadow p-5">
+          <h3 class="text-gray-500 text-sm">Products Sold</h3>
+          <p class="text-3xl font-bold text-purple-600">{{ products }}</p>
+        </div>
 
-    <div class="bg-white rounded-xl shadow p-5">
-      <h3 class="text-gray-500 text-sm">Pending Payments</h3>
-      <p class="text-3xl font-bold text-red-600">5</p>
-    </div>
-  </div>
+        <div class="bg-white rounded-xl shadow p-5">
+          <h3 class="text-gray-500 text-sm">Pending Payments</h3>
+          <p class="text-3xl font-bold text-red-600">{{ pendingPayment }}</p>
+        </div>
+      </div>
 
-  <div class="mb-6 flex flex-col md:flex-row gap-4">
-    <input
-      type="text"
-      placeholder="Search sales..."
-      class="flex-1 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500"
-    />
+      <div class="mb-6 flex flex-col md:flex-row gap-4">
+        <input
+          type="text"
+          placeholder="Search sales..."
+          class="flex-1 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500"
+        />
 
-    <select class="px-4 py-3 border rounded-lg">
-      <option>All Status</option>
-      <option>Completed</option>
-      <option>Pending</option>
-      <option>Cancelled</option>
-    </select>
-  </div>
+        <select class="px-4 py-3 border rounded-lg">
+          <option>All Status</option>
+          <option>Completed</option>
+          <option>Pending</option>
+          <option>Cancelled</option>
+        </select>
+      </div>
 
-  <div class="bg-white rounded-xl shadow overflow-x-auto">
-    <table class="min-w-full">
-      <thead class="bg-slate-800 text-white">
-        <tr>
-          @for (column of tableColumns; track column) {
-            <th class="px-5 py-4 text-left">{{ column }}</th>
-          }
-        </tr>
-      </thead>
+      <div class="bg-white rounded-xl shadow overflow-x-auto">
+        <table class="min-w-full">
+          <thead class="bg-slate-800 text-white">
+            <tr>
+              @for (column of tableColumns; track column) {
+                <th class="px-5 py-4 text-left">{{ column }}</th>
+              }
+            </tr>
+          </thead>
 
-      <tbody class="divide-y divide-gray-200">
-        @for (data of tableData; track data.number) {
-          <tr class="hover:bg-gray-50">
-            <td class="px-5 py-4 font-semibold">{{ data.number }}</td>
-            <td>{{ data.customer }}</td>
-            <td>{{ data.product }}</td>
-            <td class="text-center">{{ data.quantity }}</td>
-            <td class="text-right">${{ data.unit_price }}</td>
-            <td class="text-right font-semibold">${{ data.total }}</td>
-            <td>{{ data.date }}</td>
-            <td class="text-center">
-              <span
-                class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
-              >
-                {{ data.status }}
-              </span>
-            </td>
-            <td class="text-center">
-              <button
-                class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
-              >
-                View
-              </button>
-            </td>
-          </tr>
-        }
-        <!-- 
+          <tbody class="divide-y divide-gray-200">
+            @for (data of tableData; track data.number) {
+              <tr class="hover:bg-gray-50">
+                <td class="px-5 py-4 font-semibold">{{ data.number }}</td>
+                <td>{{ data.customer }}</td>
+                <td>{{ data.product }}</td>
+                <td class="text-center">{{ data.quantity }}</td>
+                <td class="text-right">${{ data.unit_price }}</td>
+                <td class="text-right font-semibold">${{ data.total }}</td>
+                <td>{{ data.date }}</td>
+                <td class="text-center">
+                  <span
+                    class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm"
+                  >
+                    {{ data.status }}
+                  </span>
+                </td>
+                <td class="text-center">
+                  <button
+                    class="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 rounded"
+                  >
+                    View
+                  </button>
+                </td>
+              </tr>
+            }
+            <!-- 
         <tr class="hover:bg-gray-50">
           <td class="px-5 py-4 font-semibold">INV-1002</td>
           <td>Sarah Johnson</td>
@@ -229,7 +237,11 @@
             </button>
           </td>
         </tr> -->
-      </tbody>
-    </table>
-  </div>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  } @else {
+    <app-sale-form></app-sale-form>
+  }
 </div>
